@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="css/styles.css" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="js/tailwind.config.js"></script>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#131313]/70 backdrop-blur-xl shadow-2xl shadow-black/25">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<a href="main.html" class="text-xl font-bold bg-gradient-to-r from-[#bfd7ea] via-[#508ca4] to-[#004f2d] bg-clip-text text-transparent font-['Space_Grotesk'] tracking-tight">
+                Matheus Dias
+            </a>
+<div class="hidden md:flex items-center gap-8 font-['Space_Grotesk'] font-bold tracking-tight">
+<a class="text-[#c0c8cc] hover:text-[#e5e2e1] transition-colors" href="main.html">Apresentação</a>
+<a class="text-[#93cfe9] border-b-2 border-[#93cfe9] pb-1" href="#">Metodologia</a>
+<a class="text-[#c0c8cc] hover:text-[#e5e2e1] transition-colors" href="https://api.whatsapp.com/send/?phone=54996872973&text&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer">Contato</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-6 md:px-12 max-w-7xl mx-auto">
+<!-- Hero Title Section -->
+<header class="mb-24">
+<h1 class="font-headline text-5xl md:text-7xl font-bold mb-6 signature-gradient-text tracking-tighter">
+                Como eu trabalho.
+            </h1>
+<p class="font-body text-xl text-on-surface-variant max-w-2xl leading-relaxed">
+                Transformo requisitos complexos de negócio em software de alta performance e inteligência acionável, com foco em clareza, velocidade e resultado real.
+            </p>
+</header>
+<!-- Section 1: Como Trabalho (How I Work) -->
+<section class="mb-32">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+<h2 class="font-headline text-3xl font-bold text-primary">Como Trabalho</h2>
+<div class="h-px flex-grow bg-outline-variant/15 hidden md:block mx-8 mb-3"></div>
+<span class="font-label text-sm tracking-widest text-on-surface-variant uppercase">Metodologia</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Methodology Card -->
+<div class="bg-surface-container p-8 rounded-xl group hover:bg-surface-container-high transition-all duration-300">
+<div class="mb-6 inline-flex p-3 rounded-lg bg-secondary-container text-on-secondary-container">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-3 text-on-surface">Entender a Operação</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Antes de qualquer linha de código, priorizo entender o cenário real do negócio e se o sistema está realmente entregando valor.</p>
+</div>
+<div class="bg-surface-container p-8 rounded-xl group hover:bg-surface-container-high transition-all duration-300">
+<div class="mb-6 inline-flex p-3 rounded-lg bg-secondary-container text-on-secondary-container">
+<span class="material-symbols-outlined" data-icon="bolt">bolt</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-3 text-on-surface">Performance & Estrutura</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Sistemas rápidos nascem de uma boa arquitetura. Estruturo projetos com clareza para garantir velocidade e escalabilidade.</p>
+</div>
+<div class="bg-surface-container p-8 rounded-xl group hover:bg-surface-container-high transition-all duration-300">
+<div class="mb-6 inline-flex p-3 rounded-lg bg-secondary-container text-on-secondary-container">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-3 text-on-surface">Gestão & Organização</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Experiência em organização de projetos, gestão de demandas e liderança de equipe com foco em entregas claras e bem definidas.</p>
+</div>
+<div class="bg-surface-container p-8 rounded-xl group hover:bg-surface-container-high transition-all duration-300">
+<div class="mb-6 inline-flex p-3 rounded-lg bg-secondary-container text-on-secondary-container">
+<span class="material-symbols-outlined" data-icon="handshake">handshake</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-3 text-on-surface">Transparência Total</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Comunicação direta e sem enrolação sobre o que está sendo feito, por que está sendo feito e o que esperar como resultado.</p>
+</div>
+</div>
+</section>
+<!-- Section 2: My Priorities & Mastery Metrics -->
+<section class="mb-32 grid grid-cols-1 lg:grid-cols-12 gap-16">
+<div class="lg:col-span-5">
+<h2 class="font-headline text-3xl font-bold text-tertiary mb-8">O que Priorizo</h2>
+<p class="text-on-surface-variant mb-12 max-w-md">Cada projeto tem trade-offs. Esses são os pilares que definem minha entrega profissional.</p>
+<div class="space-y-10">
+<div>
+<div class="flex justify-between items-center mb-4">
+<span class="font-headline font-bold text-on-surface">Entendimento da Operação</span>
+<span class="font-label text-tertiary">100%</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-tertiary w-full rounded-full shadow-[0_0_12px_rgba(114,219,160,0.4)]"></div>
+</div>
+<p class="mt-3 text-xs text-on-surface-variant italic">Validar se o sistema atende o esperado e gera valor real para a operação.</p>
+</div>
+<div>
+<div class="flex justify-between items-center mb-4">
+<span class="font-headline font-bold text-on-surface">Clareza & Objetividade nos Dados</span>
+<span class="font-label text-tertiary">95%</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-tertiary w-[95%] rounded-full shadow-[0_0_12px_rgba(114,219,160,0.4)]"></div>
+</div>
+<p class="mt-3 text-xs text-on-surface-variant italic">Estruturar dados de forma direta, sem enrolação — informação útil e acessível.</p>
+</div>
+<div>
+<div class="flex justify-between items-center mb-4">
+<span class="font-headline font-bold text-on-surface">Performance & Arquitetura</span>
+<span class="font-label text-tertiary">95%</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-tertiary w-[95%] rounded-full shadow-[0_0_12px_rgba(114,219,160,0.4)]"></div>
+</div>
+<p class="mt-3 text-xs text-on-surface-variant italic">Sistemas rápidos sustentados por boa estrutura de projeto desde o início.</p>
+</div>
+<div>
+<div class="flex justify-between items-center mb-4">
+<span class="font-headline font-bold text-on-surface">Visão Estratégica com Dados</span>
+<span class="font-label text-tertiary">90%</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-tertiary w-[90%] rounded-full shadow-[0_0_12px_rgba(114,219,160,0.4)]"></div>
+</div>
+<p class="mt-3 text-xs text-on-surface-variant italic">Identificar onde aplicar estudos e análises para gerar vantagem competitiva.</p>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7 bg-surface-container-low rounded-2xl p-8 border border-outline-variant/5">
+<div class="flex items-center gap-3 mb-8">
+<span class="material-symbols-outlined text-primary" data-icon="monitoring">monitoring</span>
+<h3 class="font-headline text-xl font-bold text-on-surface">Distribuição de Domínio</h3>
+</div>
+<div class="flex flex-col gap-8 h-full justify-center pb-8">
+<!-- Tonal Micro-Charts Simulation -->
+<div class="grid grid-cols-7 gap-1 items-end h-40 px-4">
+<div class="bg-surface-container-highest w-full h-[40%] rounded-t-sm"></div>
+<div class="bg-tertiary/40 w-full h-[55%] rounded-t-sm"></div>
+<div class="bg-tertiary/60 w-full h-[80%] rounded-t-sm"></div>
+<div class="signature-gradient-bg w-full h-[95%] rounded-t-sm"></div>
+<div class="bg-tertiary/60 w-full h-[70%] rounded-t-sm"></div>
+<div class="bg-tertiary/40 w-full h-[60%] rounded-t-sm"></div>
+<div class="bg-surface-container-highest w-full h-[85%] rounded-t-sm"></div>
+</div>
+<div class="grid grid-cols-7 gap-1 text-[10px] text-center font-label text-on-surface-variant">
+<span>ETL</span>
+<span>Modelagem</span>
+<span>Backend</span>
+<span>Análise</span>
+<span>Frontend</span>
+<span>Gestão</span>
+<span>BI</span>
+</div>
+<div class="p-6 bg-surface-container rounded-xl mt-4">
+<h4 class="font-headline font-bold text-on-surface mb-2">Perfil Técnico</h4>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                            Minha expertise combina o ecossistema <strong>Node.js/React/Python</strong> com ferramentas de BI como <strong>Power BI, SQL Server e Postgres</strong>. Essa capacidade permite construir o sistema e interpretar os dados que ele gera em um fluxo contínuo, sempre com foco em organização e resultado.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Professional Experience (Timeline) -->
+<section class="mb-32">
+<h2 class="font-headline text-3xl font-bold text-primary mb-16">Experiência Profissional</h2>
+<div class="space-y-16">
+<!-- Experience Item 1 -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 relative group">
+<div class="md:col-span-3">
+<div class="sticky top-40">
+<span class="text-tertiary font-headline font-bold text-lg">2025 — Presente</span>
+<div class="h-1 w-12 bg-tertiary mt-2 rounded-full"></div>
+</div>
+</div>
+<div class="md:col-span-9 bg-surface-container-low p-10 rounded-2xl group-hover:bg-surface-container transition-colors duration-300">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+<div>
+<h3 class="font-headline text-2xl font-bold text-on-surface">Inteligência de Negócios</h3>
+<p class="text-primary font-medium">Analista BI & Dados</p>
+</div>
+<div class="flex gap-2">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest">Atual</span>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+<div>
+<h4 class="font-label text-xs uppercase tracking-widest text-on-surface-variant mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="data_exploration">data_exploration</span>
+                                    Análise & Estratégia
+                                </h4>
+<ul class="space-y-4 text-sm text-on-surface-variant leading-relaxed">
+<li>• Liderança técnica no desenvolvimento de dashboards executivos que reduzem o tempo de tomada de decisão.</li>
+<li>• Visão estratégica para identificar onde aplicar estudos com dados que geram impacto real no negócio.</li>
+</ul>
+</div>
+<div>
+<h4 class="font-label text-xs uppercase tracking-widest text-on-surface-variant mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="developer_mode">developer_mode</span>
+                                    Sistemas & Integração
+                                </h4>
+<ul class="space-y-4 text-sm text-on-surface-variant leading-relaxed">
+<li>• Integração de sistemas internos e APIs para pipelines de dados em tempo real.</li>
+<li>• Organização de demandas e gestão de equipe com foco em entregas claras e eficientes.</li>
+</ul>
+</div>
+</div>
+<div class="mt-10 flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant rounded-full text-xs font-medium">Power BI</span>
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant rounded-full text-xs font-medium">SQL Server</span>
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant rounded-full text-xs font-medium">Postgres</span>
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant rounded-full text-xs font-medium">MySQL</span>
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant rounded-full text-xs font-medium">ETL</span>
+</div>
+</div>
+</div>
+<!-- Experience Item 2 -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 relative group">
+<div class="md:col-span-3">
+<div class="sticky top-40">
+<span class="text-on-surface-variant font-headline font-bold text-lg">2021 — Presente</span>
+<div class="h-1 w-12 bg-outline-variant/30 mt-2 rounded-full"></div>
+</div>
+</div>
+<div class="md:col-span-9 bg-surface-container-low p-10 rounded-2xl group-hover:bg-surface-container transition-colors duration-300">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+<div>
+<h3 class="font-headline text-2xl font-bold text-on-surface">Desenvolvedor Full Stack</h3>
+<p class="text-primary font-medium">Engenharia de Software</p>
+</div>
+<div class="flex gap-2">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest">Atual</span>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+<div>
+<h4 class="font-label text-xs uppercase tracking-widest text-on-surface-variant mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="architecture">architecture</span>
+                                    Arquitetura & Código
+                                </h4>
+<ul class="space-y-4 text-sm text-on-surface-variant leading-relaxed">
+<li>• Arquitetura e implementação de plataformas escaláveis com foco em performance e boa estrutura de projeto.</li>
+<li>• Desenvolvimento de sistemas completos, da modelagem à implementação, com boas práticas de engenharia de software.</li>
+</ul>
+</div>
+<div>
+<h4 class="font-label text-xs uppercase tracking-widest text-on-surface-variant mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="database">database</span>
+                                    Dados & Otimização
+                                </h4>
+<ul class="space-y-4 text-sm text-on-surface-variant leading-relaxed">
+<li>• Otimização de consultas em bancos de dados relacionais para garantir velocidade e eficiência.</li>
+<li>• Estruturação de dados clara e objetiva, eliminando complexidade desnecessária.</li>
+</ul>
+</div>
+</div>
+<div class="mt-10 flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant rounded-full text-xs font-medium">Node.js</span>
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant rounded-full text-xs font-medium">Python</span>
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant rounded-full text-xs font-medium">TypeScript</span>
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant rounded-full text-xs font-medium">React</span>
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant rounded-full text-xs font-medium">HTML + CSS</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA Section -->
+<section class="mt-40 mb-20">
+<div class="signature-gradient-bg p-[1px] rounded-3xl overflow-hidden">
+<div class="bg-surface-container-lowest p-12 md:p-20 text-center rounded-[calc(1.5rem-1px)]">
+<h2 class="font-headline text-4xl md:text-5xl font-bold mb-8 text-on-surface">Pronto para transformar seus dados em vantagem competitiva?</h2>
+<div class="flex flex-col md:flex-row items-center justify-center gap-6">
+<a href="https://www.linkedin.com/in/matheus-dias-2491732bb/" target="_blank" rel="noopener noreferrer" class="px-8 py-4 bg-primary text-on-primary font-bold rounded-xl transition-all hover:scale-105 active:scale-95 shadow-xl shadow-primary/20">
+                            LinkedIn
+                        </a>
+<a href="https://api.whatsapp.com/send/?phone=54996872973&text&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer" class="px-8 py-4 border border-outline-variant/30 text-on-surface font-bold rounded-xl hover:bg-surface-container-highest transition-all">
+                            Entrar em Contato
+                        </a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#1b1b1b] w-full py-12 px-8 tonal-shift">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center w-full gap-6 font-['Inter'] text-sm tracking-wide">
+<div class="flex flex-col gap-2 items-center md:items-start">
+<span class="text-lg font-bold text-[#e5e2e1] font-headline">Matheus Dias</span>
+<p class="font-['Inter'] text-sm tracking-wide text-[#c0c8cc]">© 2026 Matheus Dias.</p>
+</div>
+<div class="flex gap-8">
+<a class="text-[#c0c8cc] hover:text-[#93cfe9] transition-colors duration-200 opacity-80 hover:opacity-100" href="https://www.linkedin.com/in/matheus-dias-2491732bb/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a class="text-[#c0c8cc] hover:text-[#93cfe9] transition-colors duration-200 opacity-80 hover:opacity-100" href="https://github.com/MatheusRDias" target="_blank" rel="noopener noreferrer">GitHub</a>
+</div>
+</div>
+</footer>
+</body></html>
